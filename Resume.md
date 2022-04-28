@@ -12,7 +12,7 @@ Oct 2021 - Oct 2021
 * Corroborate Splunk findings with pcap analysis, using wireshark to identify an incident as true positive or a false positive.
 * Accurately use Splunk commands to query statistical counts of events to better visualize data sources.
 
-### Security fundamentals Course- 
+### Security fundamentals Course 
 Sep 2019 - Nov 2019
 
 * Identified network vulnerabilities, such as unauthorized ports and ensure they are thoroughly documented through the use of tools like OpenVas. 
