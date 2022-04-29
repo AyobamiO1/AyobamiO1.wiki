@@ -2,7 +2,7 @@ Resume
 Ayobami Ogunsola
 ayogunsola@gmail.com
 
-Active Top Sectret Clearance
+## Active Top Sectret Clearance
 
 # Education & Certifications
 
