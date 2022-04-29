@@ -2,6 +2,8 @@ Resume
 Ayobami Ogunsola
 ayogunsola@gmail.com
 
+Active Top Sectret Clearance
+
 # Education & Certifications
 
 ### Incident Response Splunk Fundamentals Course
@@ -59,7 +61,7 @@ GPA: 3.72
 *   remediate true vulnerabilities and intrusion attempt.
 
 
-## United States Navy USS Michael Murphy –Hawaii 
+## United States Navy USS Michael Murphy – Pearl Harbor, Hawaii 
 
 ### July 2015 - July 2018
 ### Jr Assistant security service responder
