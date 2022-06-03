@@ -1,4 +1,4 @@
-#Short and Sweet 
+# Short and Sweet 
 
  My name is Ayobami(Ayo) Ogunsola and am currently a CMS Cybervets intern. Prior to Becoming a CyberVet I went to College aiming to be a videographer/Director and took multiple course and eventually recieved my bachelors degree in communications in spring of 2013. After graduation I applied to different broadcasting organizations but had no success.
     In order for me to move forward I took it upon myself to join the U.S Navy, I enlisted and started my first duty station onboard USS Michael Murphy DDG-112 homeported in Hawaii as an Administrative clerk and personnel security manager. Three deployments later onboard that fine Naval vessel add I transferred to the Chief Management Officer's(DON OCMO) office for the Under Secretary of the Navy. I worked as an Administration manager and Executive Assistant to the Directors at the time to coordinate meetings, security detail and analysis. While at the office I became interested in cyber security and started taking courses during my sparetime.
